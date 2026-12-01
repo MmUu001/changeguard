@@ -1,6 +1,7 @@
 {
   "name": "changeguard",
-  "version": "0.7.0",
+  "version": "0.7.2",
+  "mcpName": "io.github.MmUu001/changeguard",
   "description": "ChangeGuard - sentinel for breaking changes in third-party APIs/SDKs",
   "type": "module",
   "license": "Apache-2.0",
@@ -90,5 +91,23 @@
   "homepage": "https://github.com/MmUu001/changeguard#readme",
   "bugs": {
     "url": "https://github.com/MmUu001/changeguard/issues"
-  }
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "breaking-changes",
+    "api-monitoring",
+    "codemod",
+    "impact-analysis",
+    "stripe",
+    "openai",
+    "shopify",
+    "twilio",
+    "supabase",
+    "claude-code",
+    "cursor",
+    "typescript",
+    "static-analysis",
+    "developer-tools"
+  ]
 }

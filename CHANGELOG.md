@@ -9,6 +9,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Nothing yet.
 
+## [0.7.2] - 2026-12-01
+
+### Added
+
+- `mcpName: "io.github.MmUu001/changeguard"` in package.json — the ownership
+  verification marker required by the official MCP Registry
+  (registry.modelcontextprotocol.io). `server.json` added at the repo root and
+  validated against the official registry. No functional changes; the version
+  bump exists because registry metadata must match a published npm version.
+
+## [0.7.1] - 2026-11-23
+
+### Changed
+
+- npm `keywords` populated (16 terms: mcp, breaking-changes, api-monitoring,
+  codemod, impact-analysis, provider names, claude-code, cursor, typescript,
+  static-analysis, developer-tools). The npm site search previously had zero
+  hits for this package because the field was empty. Requires a version bump
+  to reach the registry, hence 0.7.1.
+
 ## [0.7.0] - 2026-11-19
 
 ### Added
@@ -39,7 +59,10 @@ Nothing yet.
   100 files/200 call sites in 0.75s, 500/1000 in 0.84s, 2000/4000 in 1.99s —
   marginal cost ≈0.65ms/file. Reproducible via `scripts/gen-synth-repo.ts`
   (mixed TS/Py/Go generator mimicking the fixture call shapes).
-- Maintenance-mode declaration at v0.6.0: bug and security fixes only, new
+- `docs/maintenance.md`: ten-minute takeover checklist, the eight-step
+  release procedure, an index of every real pitfall hit during development,
+  an architecture map, backlog and handover notes. The project is declared
+  in **maintenance mode** at v0.6.0: bug and security fixes only, new
   features require real user demand.
 
 ### Fixed
