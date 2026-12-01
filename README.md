@@ -312,7 +312,9 @@ npm test             # vitest 全量（90+ 用例分三层）
 
 ## 品牌与官方渠道
 
-**「ChangeGuard」** 是本项目的官方名称。官方发布渠道仅为 npm 的 [`changeguard`](https://www.npmjs.com/package/changeguard) 包与本仓库；任何其他渠道、名称变体（`changeguard-pro`、`@其他scope/changeguard` 等）均非官方出品。本项目 CLI 以 Apache-2.0 发布；托管服务、Web 控制台与未来的付费能力属专有范围，不随开源包分发。
+**「ChangeGuard」** 是本项目的官方名称。官方发布渠道仅为 npm 的 [`changeguard`](https://www.npmjs.com/package/changeguard) 包与本仓库；任何
+
+目录收录：[Glama MCP Directory](https://glama.ai/mcp/servers/MmUu001/changeguard) · [MCP Official Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.MmUu001/changeguard)
 
 ## 限制 / 未来
 
