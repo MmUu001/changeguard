@@ -1,5 +1,12 @@
 # ChangeGuard 变更哨兵
 
+> **项目状态（2026-12-15 起）：功能冻结 · 只读维护。**
+> 2026-12-21 Gate C3 判定为 **分支 B（停止独立运营）**：代码与分发已闭环（203 测试全绿、
+> npm / MCP 官方 Registry / Glama 三渠道在线），但 30 天 GitHub unique visitors 实测为 1
+> （门槛 150），四条渠道合计只带来 12 次页面浏览——需求假设未获市场验证。
+> 现况：不再新增功能、不再单独发版；现有分发渠道保留不撤（零成本）；
+> 「依赖破坏检测」已作为候选检查项移交 `release-gate` backlog。
+>
 > **一句话**：盯住 Stripe / OpenAI / Shopify / Twilio / Supabase 五家厂商的破坏性变更，自动扫描你的 TS / JS / Python / Go 代码定位影响点，输出可追溯的报告、PR 草稿与 codemod 补丁，Slack / Email 即时推送。判定由确定性规则引擎完成，LLM 可选润色。
 
 - 零原生依赖：Node.js ≥ 22.13（`node:sqlite` 要求）+ 4 个纯 JS 包，Windows / macOS / Linux 开箱即用
@@ -15,11 +22,10 @@
 ```bash
 npm install
 npm run demo          # 离线跑通完整流水线（不需要任何配置）
-
-![ChangeGuard impact report](docs/images/report-screenshot.png)
-
 npm run serve         # 启动 HTTP 服务：控制台 http://localhost:8787
 ```
+
+![ChangeGuard impact report](docs/images/report-screenshot.png)
 
 启动后浏览器打开 http://localhost:8787 。控制台顶栏四标签：**控制台 · 设置 · 手册 · 套餐**。
 
